@@ -91,8 +91,8 @@ I build at the intersection of AI, healthcare, and security. Currently working o
 
 ## 📊 GitHub Stats
 
-![Somashekar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=somashekar-s&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=somashekar-s&layout=compact&theme=radical)
+![Somashekar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=creator0017&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=creator0017&layout=compact&theme=radical)
 
 ---
 
