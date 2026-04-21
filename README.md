@@ -1,6 +1,6 @@
 # Hi there, I'm Somashekar S 👋
 
-**Full Stack & AI Developer · CSE @ SVIT Bengaluru (2027) · Building real products with AI**
+**mern Stack  · CSE @ SVIT Bengaluru (2027) · Building real products with AI**
 
 I build at the intersection of AI, healthcare, and security. Currently working on production apps using Claude API, React Native, MERN, and FastAPI. Hackathon finalist with a track record of shipping fast and solving real problems.
 
